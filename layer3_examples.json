@@ -1,0 +1,159 @@
+[
+  {
+    "id": "l3_ex1",
+    "propositions": [
+      {"id": "p1", "text": "Students already work and pay taxes."},
+      {"id": "p2", "text": "They should therefore be allowed to vote."},
+      {"id": "p3", "text": "Young people should be allowed to vote."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p2", "premises": ["p1"]},
+      {"id": "a2", "claim": "p3", "premises": ["p2"]}
+    ],
+    "relations": [
+      {"id": "r1", "source": "a1", "target": "a2", "type": "support"}
+    ]
+  },
+  {
+    "id": "l3_ex2",
+    "propositions": [
+      {"id": "p1", "text": "The policy will save money."},
+      {"id": "p2", "text": "The policy will harm vulnerable families."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p1", "premises": []},
+      {"id": "a2", "claim": "p2", "premises": []}
+    ],
+    "relations": [
+      {"id": "r1", "source": "a2", "target": "a1", "type": "rebut"}
+    ]
+  },
+  {
+    "id": "l3_ex3",
+    "propositions": [
+      {"id": "p1", "text": "One patient improved after treatment."},
+      {"id": "p2", "text": "The treatment is effective."},
+      {"id": "p3", "text": "One anecdote is not reliable evidence."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p2", "premises": ["p1"]},
+      {"id": "a2", "claim": "p3", "premises": []}
+    ],
+    "relations": [
+      {"id": "r1", "source": "a2", "target": "a1", "type": "undercut"}
+    ]
+  },
+  {
+    "id": "l3_ex4",
+    "propositions": [
+      {"id": "p1", "text": "Air pollution causes respiratory disease."},
+      {"id": "p2", "text": "The city has dangerous pollution levels."},
+      {"id": "p3", "text": "The city should restrict car traffic."},
+      {"id": "p4", "text": "Restricting car traffic would hurt local businesses."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p2", "premises": ["p1"]},
+      {"id": "a2", "claim": "p3", "premises": ["p2"]},
+      {"id": "a3", "claim": "p4", "premises": []}
+    ],
+    "relations": [
+      {"id": "r1", "source": "a1", "target": "a2", "type": "support"},
+      {"id": "r2", "source": "a3", "target": "a2", "type": "rebut"}
+    ]
+  },
+  {
+    "id": "l3_ex5",
+    "propositions": [
+      {"id": "p1", "text": "Although IBM's numbers haven't been staggering recently."},
+      {"id": "p2", "text": "The mood in the stock market could be better on the whole."},
+      {"id": "p3", "text": "You should buy IBM shares if you want to invest."},
+      {"id": "p4", "text": "Their products will still sell in bad times."},
+      {"id": "p5", "text": "Such a share is not as sensitive as those of other IT companies."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p3", "premises": ["p4", "p5"]},
+      {"id": "a2", "claim": "p1", "premises": []},
+      {"id": "a3", "claim": "p2", "premises": []}
+    ],
+    "relations": [
+      {"id": "r1", "source": "a2", "target": "a1", "type": "rebut"},
+      {"id": "r2", "source": "a3", "target": "a1", "type": "rebut"}
+    ]
+  },
+  {
+    "id": "l3_ex6",
+    "propositions": [
+      {"id": "p1", "text": "Private cars produce high emissions."},
+      {"id": "p2", "text": "Reducing car use would improve air quality."},
+      {"id": "p3", "text": "The city should expand public transport."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p2", "premises": ["p1"]},
+      {"id": "a2", "claim": "p3", "premises": ["p2"]}
+    ],
+    "relations": [
+      {"id": "r1", "source": "a1", "target": "a2", "type": "support"}
+    ]
+  },
+  {
+    "id": "l3_ex7",
+    "propositions": [
+      {"id": "p1", "text": "This survey shows strong public support."},
+      {"id": "p2", "text": "The reform should be adopted."},
+      {"id": "p3", "text": "The survey sample was biased."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p2", "premises": ["p1"]},
+      {"id": "a2", "claim": "p3", "premises": []}
+    ],
+    "relations": [
+      {"id": "r1", "source": "a2", "target": "a1", "type": "undercut"}
+    ]
+  },
+  {
+    "id": "l3_ex8",
+    "propositions": [
+      {"id": "p1", "text": "The measure is expensive."},
+      {"id": "p2", "text": "It is difficult to enforce."},
+      {"id": "p3", "text": "The measure should not be adopted."},
+      {"id": "p4", "text": "A cheaper alternative already exists."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p3", "premises": ["p1", "p2", "p4"]},
+      {"id": "a2", "claim": "p4", "premises": []}
+    ],
+    "relations": [
+      {"id": "r1", "source": "a2", "target": "a1", "type": "support"}
+    ]
+  },
+  {
+    "id": "l3_ex9",
+    "propositions": [
+      {"id": "p1", "text": "Fear of punishment hence does not deter murderers."},
+      {"id": "p2", "text": "The state ought to prevent murder, not avenge it."},
+      {"id": "p3", "text": "A re-introduction of capital punishment in Germany would be a step back into the Middle Ages."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p2", "premises": ["p1"]},
+      {"id": "a2", "claim": "p3", "premises": []}
+    ],
+    "relations": [
+      {"id": "r1", "source": "a1", "target": "a2", "type": "support"}
+    ]
+  },
+  {
+    "id": "l3_ex10",
+    "propositions": [
+      {"id": "p1", "text": "The numbers were collected in a biased way."},
+      {"id": "p2", "text": "The reform works."},
+      {"id": "p3", "text": "The numbers show the reform works."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p2", "premises": ["p3"]},
+      {"id": "a2", "claim": "p1", "premises": []}
+    ],
+    "relations": [
+      {"id": "r1", "source": "a2", "target": "a1", "type": "undercut"}
+    ]
+  }
+]

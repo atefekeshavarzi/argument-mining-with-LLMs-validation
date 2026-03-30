@@ -1,0 +1,123 @@
+[
+  {
+    "id": "ex1",
+    "text": "Public transport is too expensive. Ticket prices should be reduced.",
+    "propositions": [
+      {"id": "p1", "text": "Public transport is too expensive."},
+      {"id": "p2", "text": "Ticket prices should be reduced."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p2", "premises": ["p1"]}
+    ]
+  },
+  {
+    "id": "ex2",
+    "text": "Uniforms reduce peer pressure. They simplify school mornings. School uniforms should remain mandatory.",
+    "propositions": [
+      {"id": "p1", "text": "Uniforms reduce peer pressure."},
+      {"id": "p2", "text": "They simplify school mornings."},
+      {"id": "p3", "text": "School uniforms should remain mandatory."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p3", "premises": ["p1", "p2"]}
+    ]
+  },
+  {
+    "id": "ex3",
+    "text": "The law should be repealed.",
+    "propositions": [
+      {"id": "p1", "text": "The law should be repealed."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p1", "premises": []}
+    ]
+  },
+  {
+    "id": "ex4",
+    "text": "Air pollution causes respiratory disease. The city has dangerous pollution levels. The city should restrict car traffic.",
+    "propositions": [
+      {"id": "p1", "text": "Air pollution causes respiratory disease."},
+      {"id": "p2", "text": "The city has dangerous pollution levels."},
+      {"id": "p3", "text": "The city should restrict car traffic."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p2", "premises": ["p1"]},
+      {"id": "a2", "claim": "p3", "premises": ["p2"]}
+    ]
+  },
+  {
+    "id": "ex5",
+    "text": "Life expectancy is increasing. Birth rates are declining. Our society will have many more elderly people. The pension system must be reformed.",
+    "propositions": [
+      {"id": "p1", "text": "Life expectancy is increasing."},
+      {"id": "p2", "text": "Birth rates are declining."},
+      {"id": "p3", "text": "Our society will have many more elderly people."},
+      {"id": "p4", "text": "The pension system must be reformed."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p3", "premises": ["p1", "p2"]},
+      {"id": "a2", "claim": "p4", "premises": ["p3"]}
+    ]
+  },
+  {
+    "id": "ex6",
+    "text": "Students already work and pay taxes. Therefore, they should be allowed to vote.",
+    "propositions": [
+      {"id": "p1", "text": "Students already work and pay taxes."},
+      {"id": "p2", "text": "Therefore, they should be allowed to vote."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p2", "premises": ["p1"]}
+    ]
+  },
+  {
+    "id": "ex7",
+    "text": "Private cars produce high emissions. Reducing car use would improve air quality. The city should expand public transport.",
+    "propositions": [
+      {"id": "p1", "text": "Private cars produce high emissions."},
+      {"id": "p2", "text": "Reducing car use would improve air quality."},
+      {"id": "p3", "text": "The city should expand public transport."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p2", "premises": ["p1"]},
+      {"id": "a2", "claim": "p3", "premises": ["p2"]}
+    ]
+  },
+  {
+    "id": "ex8",
+    "text": "The policy will save money. It will harm low-income families.",
+    "propositions": [
+      {"id": "p1", "text": "The policy will save money."},
+      {"id": "p2", "text": "It will harm low-income families."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p1", "premises": []},
+      {"id": "a2", "claim": "p2", "premises": []}
+    ]
+  },
+  {
+    "id": "ex9",
+    "text": "Traffic congestion has increased every year. Air quality has worsened. The city should discourage car use.",
+    "propositions": [
+      {"id": "p1", "text": "Traffic congestion has increased every year."},
+      {"id": "p2", "text": "Air quality has worsened."},
+      {"id": "p3", "text": "The city should discourage car use."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p3", "premises": ["p1", "p2"]}
+    ]
+  },
+  {
+    "id": "ex10",
+    "text": "Children need regular exercise. Daily physical education improves student health. Schools should require daily physical education.",
+    "propositions": [
+      {"id": "p1", "text": "Children need regular exercise."},
+      {"id": "p2", "text": "Daily physical education improves student health."},
+      {"id": "p3", "text": "Schools should require daily physical education."}
+    ],
+    "arguments": [
+      {"id": "a1", "claim": "p2", "premises": ["p1"]},
+      {"id": "a2", "claim": "p3", "premises": ["p2"]}
+    ]
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "small_benchmark": {
+    "examples": 10,
+    "strategy": "chain",
+    "exact_match_examples": 10,
+    "exact_match_rate": 1.0,
+    "argument_precision": 1.0,
+    "argument_recall": 1.0,
+    "argument_f1": 1.0
+  },
+  "xml_benchmark_with_rebuttals": {
+    "documents": 112,
+    "strategy": "chain",
+    "include_rebuttals": true,
+    "exact_match_documents": 3,
+    "exact_match_rate": 0.0268,
+    "argument_precision": 0.0945,
+    "argument_recall": 0.0751,
+    "argument_f1": 0.081
+  },
+  "xml_benchmark_without_rebuttals": {
+    "documents": 109,
+    "strategy": "chain",
+    "include_rebuttals": false,
+    "exact_match_documents": 4,
+    "exact_match_rate": 0.0367,
+    "argument_precision": 0.0489,
+    "argument_recall": 0.0596,
+    "argument_f1": 0.052
+  },
+  "hard_cases": {
+    "micro_d08": {
+      "documents": 1,
+      "strategy": "chain",
+      "include_rebuttals": true,
+      "exact_match_documents": 1,
+      "exact_match_rate": 1.0,
+      "argument_precision": 1.0,
+      "argument_recall": 1.0,
+      "argument_f1": 1.0
+    },
+    "micro_d10": {
+      "documents": 1,
+      "strategy": "chain",
+      "include_rebuttals": true,
+      "exact_match_documents": 1,
+      "exact_match_rate": 1.0,
+      "argument_precision": 1.0,
+      "argument_recall": 1.0,
+      "argument_f1": 1.0
+    }
+  }
+}

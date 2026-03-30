@@ -1,0 +1,494 @@
+[
+  {
+    "id": "micro_d08",
+    "text": "Although IBM's numbers haven't been staggering recently, and the mood in the stock market could be better on the whole, you should buy IBM shares if you want to invest. Because for one thing, their products will still sell in bad times, and in addition, such a share is not as sensitive as those of other IT companies.",
+    "propositions": [
+      {
+        "id": "p1",
+        "text": "Although IBM's numbers haven't been staggering recently,"
+      },
+      {
+        "id": "p2",
+        "text": "and the mood in the stock market could be better on the whole,"
+      },
+      {
+        "id": "p3",
+        "text": "you should buy IBM shares if you want to invest."
+      },
+      {
+        "id": "p4",
+        "text": "Because for one thing, their products will still sell in bad times,"
+      },
+      {
+        "id": "p5",
+        "text": "and in addition, such a share is not as sensitive as those of other IT companies."
+      }
+    ],
+    "arguments": [
+      {
+        "id": "a1",
+        "claim": "p3",
+        "premises": [
+          "p4",
+          "p5"
+        ]
+      },
+      {
+        "id": "a2",
+        "claim": "p1",
+        "premises": []
+      },
+      {
+        "id": "a3",
+        "claim": "p2",
+        "premises": []
+      }
+    ]
+  },
+  {
+    "id": "micro_d10",
+    "text": "In a few decades our society will have a disproportionate number of old people: the life expectancy is constantly rising, and at the same time birth rates are declining. Although having children has become more fashionable again in recent years, these short-term fluctuations in birth rates don't change the general trend at all.",
+    "propositions": [
+      {
+        "id": "p1",
+        "text": "In a few decades our society will have a disproportionate number of old people:"
+      },
+      {
+        "id": "p2",
+        "text": "the life expectancy is constantly rising,"
+      },
+      {
+        "id": "p3",
+        "text": "and at the same time birth rates are declining."
+      },
+      {
+        "id": "p4",
+        "text": "Although having children has become more fashionable again in recent years,"
+      },
+      {
+        "id": "p5",
+        "text": "these short-term fluctuations in birth rates don't change the general trend at all."
+      }
+    ],
+    "arguments": [
+      {
+        "id": "a1",
+        "claim": "p1",
+        "premises": [
+          "p2",
+          "p3"
+        ]
+      },
+      {
+        "id": "a2",
+        "claim": "p4",
+        "premises": []
+      }
+    ]
+  },
+  {
+    "id": "micro_b001",
+    "text": "Yes, it's annoying and cumbersome to separate your rubbish properly all the time. Three different bin bags stink away in the kitchen and have to be sorted into different wheelie bins. But still Germany produces way too much rubbish and too many resources are lost when what actually should be separated and recycled is burnt. We Berliners should take the chance and become pioneers in waste separation!",
+    "propositions": [
+      {
+        "id": "p1",
+        "text": "Yes, it's annoying and cumbersome to separate your rubbish properly all the time."
+      },
+      {
+        "id": "p2",
+        "text": "Three different bin bags stink away in the kitchen and have to be sorted into different wheelie bins."
+      },
+      {
+        "id": "p3",
+        "text": "But still Germany produces way too much rubbish"
+      },
+      {
+        "id": "p4",
+        "text": "and too many resources are lost when what actually should be separated and recycled is burnt."
+      },
+      {
+        "id": "p5",
+        "text": "We Berliners should take the chance and become pioneers in waste separation!"
+      }
+    ],
+    "arguments": [
+      {
+        "id": "a1",
+        "claim": "p1",
+        "premises": [
+          "p2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro_b005",
+    "text": "Intelligence services must urgently be regulated more tightly by parliament; this should be clear to everyone after the disclosures of Edward Snowden. Granted, those concern primarily the British and American intelligence services, but the German services evidently do collaborate with them closely. Their tools, data and expertise have been used to keep us under surveillance for a long time.",
+    "propositions": [
+      {
+        "id": "p1",
+        "text": "Intelligence services must urgently be regulated more tightly by parliament;"
+      },
+      {
+        "id": "p2",
+        "text": "this should be clear to everyone after the disclosures of Edward Snowden."
+      },
+      {
+        "id": "p3",
+        "text": "Granted, those concern primarily the British and American intelligence services,"
+      },
+      {
+        "id": "p4",
+        "text": "but the German services evidently do collaborate with them closely."
+      },
+      {
+        "id": "p5",
+        "text": "Their tools, data and expertise have been used to keep us under surveillance for a long time."
+      }
+    ],
+    "arguments": [
+      {
+        "id": "a1",
+        "claim": "p1",
+        "premises": [
+          "p2"
+        ]
+      },
+      {
+        "id": "a2",
+        "claim": "p4",
+        "premises": [
+          "p5"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro_b018",
+    "text": "The choice of an attending physician is at the discretion of the patient. Yet the funds of the health insurance companies are a common benefit for all premium payers. They should not be spent on personal preferences without proven use. The effectiveness of many natural remedies has not been demonstrated. Therefore no unproven and unrecognized treatments by naturopaths should be reimbursed by the insurance companies.",
+    "propositions": [
+      {
+        "id": "p1",
+        "text": "The choice of an attending physician is at the discretion of the patient."
+      },
+      {
+        "id": "p2",
+        "text": "Yet the funds of the health insurance companies are a common benefit for all premium payers."
+      },
+      {
+        "id": "p3",
+        "text": "They should not be spent on personal preferences without proven use."
+      },
+      {
+        "id": "p4",
+        "text": "The effectiveness of many natural remedies has not been demonstrated."
+      },
+      {
+        "id": "p5",
+        "text": "Therefore no unproven and unrecognized treatments by naturopaths should be reimbursed by the insurance companies."
+      }
+    ],
+    "arguments": [
+      {
+        "id": "a1",
+        "claim": "p3",
+        "premises": [
+          "p2"
+        ]
+      },
+      {
+        "id": "a2",
+        "claim": "p5",
+        "premises": [
+          "p3",
+          "p4"
+        ]
+      },
+      {
+        "id": "a3",
+        "claim": "p1",
+        "premises": []
+      }
+    ]
+  },
+  {
+    "id": "micro_b023",
+    "text": "No human being or human committee should again be given the permission to rule over 'life or death'. Courts are also subject to human error. That's why Germany should not introduce capital punishment! Every human, even those who have committed a despicable crime, can bring themselves to regret and change their opinion. A door must remain open for making amends.",
+    "propositions": [
+      {
+        "id": "p1",
+        "text": "No human being or human committee should again be given the permission to rule over 'life or death'."
+      },
+      {
+        "id": "p2",
+        "text": "Courts are also subject to human error."
+      },
+      {
+        "id": "p3",
+        "text": "That's why Germany should not introduce capital punishment!"
+      },
+      {
+        "id": "p4",
+        "text": "Every human, even those who have committed a despicable crime, can bring themselves to regret and change their opinion."
+      },
+      {
+        "id": "p5",
+        "text": "A door must remain open for making amends."
+      }
+    ],
+    "arguments": [
+      {
+        "id": "a1",
+        "claim": "p3",
+        "premises": [
+          "p1",
+          "p2",
+          "p5"
+        ]
+      },
+      {
+        "id": "a2",
+        "claim": "p5",
+        "premises": [
+          "p4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro_b028",
+    "text": "The universities in Germany should not under any circumstances charge tuition fees. This would impede or prevent access to those who are financially weaker. The anticipated objectives of tuition fees can be achieved by other means. There are other instruments to motivate tighter discipline while studying. And funding-wise it ought to be considered how costs incurred by students from other (federal) states can be reimbursed.",
+    "propositions": [
+      {
+        "id": "p1",
+        "text": "The universities in Germany should not under any circumstances charge tuition fees."
+      },
+      {
+        "id": "p2",
+        "text": "This would impede or prevent access to those who are financially weaker."
+      },
+      {
+        "id": "p3",
+        "text": "The anticipated objectives of tuition fees can be achieved by other means."
+      },
+      {
+        "id": "p4",
+        "text": "There are other instruments to motivate tighter discipline while studying."
+      },
+      {
+        "id": "p5",
+        "text": "And funding-wise it ought to be considered how costs incurred by students from other (federal) states can be reimbursed."
+      }
+    ],
+    "arguments": [
+      {
+        "id": "a1",
+        "claim": "p1",
+        "premises": [
+          "p2",
+          "p3"
+        ]
+      },
+      {
+        "id": "a2",
+        "claim": "p3",
+        "premises": [
+          "p4",
+          "p5"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro_b036",
+    "text": "Video games ought to be included in the ranks of Olympic events. The performance often required by players is considerable and by all means comparable to physical efforts. Various skills are promoted and required by different games, including planning abilities, reaction time, and reasoning to name but a few. Considering their requirements, some video games are not relevant as sports, but this issue should be solvable through a clearly structured preselection process.",
+    "propositions": [
+      {
+        "id": "p1",
+        "text": "Video games ought to be included in the ranks of Olympic events."
+      },
+      {
+        "id": "p2",
+        "text": "The performance often required by players is considerable and by all means comparable to physical efforts."
+      },
+      {
+        "id": "p3",
+        "text": "Various skills are promoted and required by different games,"
+      },
+      {
+        "id": "p4",
+        "text": "including planning abilities, reaction time, and reasoning to name but a few."
+      },
+      {
+        "id": "p5",
+        "text": "Considering their requirements, some video games are not relevant as sports,"
+      },
+      {
+        "id": "p6",
+        "text": "but this issue should be solvable through a clearly structured preselection process."
+      }
+    ],
+    "arguments": [
+      {
+        "id": "a1",
+        "claim": "p1",
+        "premises": [
+          "p2"
+        ]
+      },
+      {
+        "id": "a2",
+        "claim": "p2",
+        "premises": [
+          "p3"
+        ]
+      },
+      {
+        "id": "a3",
+        "claim": "p5",
+        "premises": []
+      }
+    ]
+  },
+  {
+    "id": "micro_k011",
+    "text": "Rent increases upon re-letting aren't bad as such, if it's only a small amount, as they have more pull in the end anyway. they\u2019re very bad however, if the rent suddenly climbs by \u20ac100 or \u20ac200. With those kinds of amounts you think twice about whether you really want to stay in the flat. If there must be rent increases, there should also be a cap to avoid nasty surprises. This helps the landlords, as they can adjust their expenses through the increase, and also the tenants, as they can plan for a maximum rent increase. That the landlords are then slightly restricted in the administration of their property is not a problem,",
+    "propositions": [
+      {
+        "id": "p1",
+        "text": "Rent increases upon re-letting aren't bad as such, if it's only a small amount,"
+      },
+      {
+        "id": "p2",
+        "text": "as they have more pull in the end anyway."
+      },
+      {
+        "id": "p3",
+        "text": "they\u2019re very bad however, if the rent suddenly climbs by \u20ac100 or \u20ac200."
+      },
+      {
+        "id": "p4",
+        "text": "With those kinds of amounts you think twice about whether you really want to stay in the flat."
+      },
+      {
+        "id": "p5",
+        "text": "If there must be rent increases, there should also be a cap to avoid nasty surprises."
+      },
+      {
+        "id": "p6",
+        "text": "This helps the landlords,"
+      },
+      {
+        "id": "p7",
+        "text": "as they can adjust their expenses through the increase,"
+      },
+      {
+        "id": "p8",
+        "text": "and also the tenants,"
+      },
+      {
+        "id": "p9",
+        "text": "as they can plan for a maximum rent increase."
+      },
+      {
+        "id": "p10",
+        "text": "That the landlords are then slightly restricted in the administration of their property is not a problem,"
+      }
+    ],
+    "arguments": [
+      {
+        "id": "a1",
+        "claim": "p3",
+        "premises": [
+          "p4"
+        ]
+      },
+      {
+        "id": "a2",
+        "claim": "p5",
+        "premises": [
+          "p3",
+          "p6",
+          "p8",
+          "p10"
+        ]
+      },
+      {
+        "id": "a3",
+        "claim": "p6",
+        "premises": [
+          "p7"
+        ]
+      },
+      {
+        "id": "a4",
+        "claim": "p8",
+        "premises": [
+          "p9"
+        ]
+      },
+      {
+        "id": "a5",
+        "claim": "p10",
+        "premises": [
+          "p2"
+        ]
+      },
+      {
+        "id": "a6",
+        "claim": "p1",
+        "premises": []
+      }
+    ]
+  },
+  {
+    "id": "micro_k020",
+    "text": "Despite the death penalty there are significantly more homicides in the US than in Germany. Fear of punishment hence does not deter murderers. 'An eye for an eye' seems to miss the point. The state ought to prevent murder - not avenge it. A re-introduction of capital punishment in Germany would be a step back into the Middle Ages.",
+    "propositions": [
+      {
+        "id": "p1",
+        "text": "Despite the death penalty there are significantly more homicides in the US than in Germany."
+      },
+      {
+        "id": "p2",
+        "text": "Fear of punishment hence does not deter murderers."
+      },
+      {
+        "id": "p3",
+        "text": "'An eye for an eye' seems to miss the point."
+      },
+      {
+        "id": "p4",
+        "text": "The state ought to prevent murder - not avenge it."
+      },
+      {
+        "id": "p5",
+        "text": "A re-introduction of capital punishment in Germany would be a step back into the Middle Ages."
+      }
+    ],
+    "arguments": [
+      {
+        "id": "a1",
+        "claim": "p2",
+        "premises": [
+          "p1"
+        ]
+      },
+      {
+        "id": "a2",
+        "claim": "p3",
+        "premises": [
+          "p2"
+        ]
+      },
+      {
+        "id": "a3",
+        "claim": "p4",
+        "premises": [
+          "p3",
+          "p5"
+        ]
+      }
+    ]
+  }
+]

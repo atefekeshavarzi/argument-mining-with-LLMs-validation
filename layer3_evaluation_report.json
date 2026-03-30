@@ -1,0 +1,10 @@
+{
+  "heuristic_baseline": {
+    "examples": 10,
+    "exact_match_examples": 7,
+    "exact_match_rate": 0.7,
+    "relation_precision": 0.85,
+    "relation_recall": 0.9,
+    "relation_f1": 0.8667
+  }
+}
